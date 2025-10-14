@@ -149,5 +149,3 @@ Estudiante de Ingeniería en Software
 ## 📄 Licencia
 
 Este proyecto se distribuye bajo la licencia **MIT**.
-
-```
